@@ -1,6 +1,6 @@
-# 👋 Hey there, I'm Jerry Barry
+# 👋 Hey, I'm Jerry Barry
 
-## 🎨 Frontend Developer crafting pixel-perfect web experiences
+## 🎨 Frontend Developer 
 
 - 🌐 Specializing in React & Next.js applications
 - 💡 Turning design concepts into interactive interfaces  
