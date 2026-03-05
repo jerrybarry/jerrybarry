@@ -7,8 +7,7 @@
 - 🛠️ Building with modern JavaScript and Tailwind CSS
 
 **📬 Get in touch:** baarjeremiah@gmail.com  
-**🌐 Portfolio:** <i>...in progress</i> 😌
-
+**🌐 Portfolio:** https://jerrybarry.vercel.app
 ---
 
 ## 💻 What I Work With
